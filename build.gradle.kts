@@ -54,3 +54,7 @@ tasks.register<Copy>("copyUi"){
 tasks.withType<BootRun> {
 	dependsOn("copyUi")
 }
+
+tasks.withType<ProcessResources> {
+	dependsOn("copyUi")
+}
